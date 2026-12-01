@@ -1,0 +1,281 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+main{
+  text-align: center;
+  padding: 20px;
+}
+.fundo-principal{ background-color: rgb(207, 157, 96); }
+.fundo-hobby{ background-color: rgb(167, 167, 167); }
+.fundo-planos{ background-color: rgb(165, 165, 160); }
+.fundo-culinaria{ background-color: rgb(210, 105, 30); }
+.fundo-curriculo{ background-color: rgb(44, 62, 80); }
+header{
+  text-align: center;
+  padding: 20px 0;
+  background-color: rgba(0, 0, 0, 0.85);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: linear-gradient(120deg, rgb(30, 30, 30), rgb(75, 75, 75));
+}
+header .logo{
+  color: white;
+  text-decoration: none;
+  font-size: 28px;
+  font-weight: bold;
+}
+header nav ul{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+header nav a{
+ text-decoration: none;
+  color: white;
+  padding: 8px 14px;
+  background-color: rgb(71, 71, 71);
+  border-radius: 5px;
+  font-size: 14px;
+  display: inline-block;
+  transition: 0.5s;
+}
+header nav a:hover{
+  background-color: rgb(170, 155, 122);
+  transform: translate(0px, -4px);
+}
+.cards{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 900px;
+  margin: 30px auto;
+}
+.card{
+  width: 250px;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 2px solid white;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+  overflow: hidden; 
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.6);
+  transition: 0.4s;
+  animation-duration: 0.8s;
+}
+.card:hover {
+  border-radius: 25px; 
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5);
+}
+.card img{
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  opacity: 1;
+  transition: 0.4s;
+}
+.card:hover img {
+  opacity: 0.8;          
+  border-radius: 18px;
+}  
+.receita{
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 30px;
+  background-color: rgba(0, 0, 0, 0.6); 
+  border: 2px solid rgb(255, 200, 100); 
+  border-radius: 15px;
+  padding: 25px;
+  margin: 25px auto;
+  max-width: 900px;
+  text-align: left;
+  animation-duration: 0.8s;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.6);
+}
+}
+.card:hover{
+  width: 265px; 
+  transform: scale(1.04); 
+  border-radius: 25px;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5);
+}
+.receita-imagem{
+  width: 260px;
+  min-width: 260px;
+  max-width: 260px; 
+}
+.receita-imagem img{
+  width: 260px; 
+  height: auto; 
+  display: block;
+  border-radius: 12px;
+  transition: 0.4s;
+}
+.receita-imagem img:hover{
+  opacity: 0.85;
+  border-radius: 25px;
+  transform: scale(1.03);
+  border-radius: 25px;
+}
+.receita-texto{
+  flex: 1;
+  min-width: 0;
+  max-height: none;
+  overflow: visible;
+}
+.receita-texto h3{
+  margin-top: 0;
+  color: rgb(255, 200, 100); 
+  font-size: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2); 
+  padding-bottom: 8px;
+}
+.receita-texto h4{
+  color: rgb(255, 225, 160);
+  font-size: 18px;
+  margin-bottom: 8px;
+  margin-top: 15px;
+}
+.receita-texto ul{
+  line-height: 1.5; 
+  margin-top: 0;
+  padding-left: 20px;
+}
+main h1 {
+  animation-name: pulsar;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+main ul{
+  list-style-position: inside;
+  padding: 0;
+}
+footer{
+  margin-top: 50px;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.4);
+  text-align: center;
+  background: linear-gradient(120deg, rgb(30, 30, 30), rgb(75, 75, 75));
+}
+.seção-curriculo{
+  background-color: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 800px;
+  text-align: left;
+  max-height: 280px; 
+  overflow: scroll;
+}
+.seção-curriculo h3{
+  color: rgb(197, 14, 14);
+  margin-top: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 10px;
+}
+.tabela-habilidades{
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+.tabela-habilidades th, .tabela-habilidades td{
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 12px;
+  text-align: left;
+}
+.tabela-habilidades th{
+  background-color: rgb(71, 71, 71);
+  color: rgb(255, 187, 0);
+}
+.form{
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+.form label{
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+.form input, .form textarea{
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+.form input:focus, .form textarea:focus{
+  outline: none;
+  border: 2px solid rgb(0, 0, 0);
+}
+.botoes-form{
+  display: flex;
+  gap: 15px;
+}
+.botao-enviar, .botao-limpar{
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+}
+.botao-enviar{ 
+  background-color: rgb(71, 71, 71); 
+  color: rgb(255, 255, 255); 
+}
+.botao-enviar:hover{ 
+  background-color: rgb(251, 255, 2);
+  color: black;
+  transform: translate(0px, -4px);
+}
+.botao-limpar{ 
+  background-color: rgb(71, 71, 71); 
+}
+.botao-limpar:hover{ 
+  background-color: rgb(251, 255, 2); 
+  color: black;
+}
+.etiqueta{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: rgb(5, 228, 35);
+  color: black;
+  font-weight: bold;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.5);
+}
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translate(0px, 20px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(0px, 0px);
+  }
+}
+@keyframes pulsar {
+  from {
+    transform: scale(1);
+    color: white;
+  }
+  to {
+    transform: scale(1.05);
+    color: rgb(255, 225, 160);
+  }
+}
